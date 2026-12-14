@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b1d">
+  <meta name="description" content="Не та реальность — онлайн-библиотека авторской манги и комиксов.">
+  <title>НЕ ТА РЕАЛЬНОСТЬ — авторская манга и комиксы</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Не та реальность — главная">
+      <span class="brand-mark">✦</span><span>НЕ ТА <b>РЕАЛЬНОСТЬ</b></span>
+    </a>
+    <nav aria-label="Главная навигация">
+      <a href="#home">Главная</a><a href="#catalog">Каталог</a><a href="#about">О проекте</a>
+    </nav>
+    <a class="nav-cta" href="#catalog">Открыть библиотеку <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> АВТОРСКАЯ БИБЛИОТЕКА</p>
+        <h1>Истории,<br>в которых <em>можно</em><br>потеряться.</h1>
+        <p class="hero-text">Место, где появляются другие миры, звучат важные слова и каждая история оставляет свой след.</p>
+        <a class="primary-button" href="#catalog">Исследовать истории <span>→</span></a>
+        <div class="hero-note"><span class="spark">✧</span> ТВОЯ СЛЕДУЮЩАЯ ЛЮБИМАЯ ИСТОРИЯ НАЧИНАЕТСЯ ЗДЕСЬ</div>
+      </div>
+      <div class="hero-art" aria-label="Декоративная иллюстрация ночного портала">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="portal"><div class="portal-core"></div><span class="portal-star">✦</span></div>
+        <span class="floating f1">✧</span><span class="floating f2">✦</span><span class="floating f3">·</span>
+        <div class="art-caption"><span>01 / 02</span><span>МИРЫ ЗА ГРАНЬЮ</span></div>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="catalog">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span> НАШИ ИСТОРИИ</p><h2>Каталог <em>произведений</em></h2></div>
+        <p class="section-description">Первые истории уже готовят свои страницы.<br>Заглядывай сюда — здесь будут обновления.</p>
+      </div>
+      <div class="catalog-tools">
+        <label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Найти историю..." aria-label="Найти историю"></label>
+        <div class="filter-label">ВСЕ ИСТОРИИ <span>✦</span></div>
+      </div>
+      <div class="cards" id="cards">
+        <article class="story-card" data-search="пока не погас свет ася мини манга">
+          <div class="cover cover-light">
+            <div class="cover-no">01</div><div class="cover-moon"></div><div class="cover-line"></div>
+            <div class="cover-title">ПОКА НЕ<br><i>ПОГАС</i> СВЕТ</div>
+            <div class="cover-sub">АВТОРСКАЯ МИНИ-МАНГА</div><div class="cover-bottom">✦</div>
+          </div>
+          <div class="card-info"><div><p class="card-type">МИНИ-МАНГА <span>·</span> 20 СТРАНИЦ</p><h3>Пока не погас свет</h3><p class="card-desc">История Аси. Скоро здесь появятся описание, главы и страницы.</p></div><span class="status">СКОРО</span></div>
+        </article>
+        <article class="story-card" data-search="город который не замечал вера мини манга">
+          <div class="cover cover-city">
+            <div class="city-glow"></div><div class="city-silhouette"></div>
+            <div class="cover-no">02</div><div class="cover-title">ГОРОД,<br><i>КОТОРЫЙ</i><br>НЕ ЗАМЕЧАЛ</div>
+            <div class="cover-sub">АВТОРСКАЯ МИНИ-МАНГА</div><div class="cover-bottom">✧</div>
+          </div>
+          <div class="card-info"><div><p class="card-type">МИНИ-МАНГА <span>·</span> 20 СТРАНИЦ</p><h3>Город, который не замечал</h3><p class="card-desc">История Веры. Скоро здесь появятся описание, главы и страницы.</p></div><span class="status">СКОРО</span></div>
+        </article>
+      </div>
+      <p class="empty-state" id="empty" hidden>Историй с таким названием пока нет.</p>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-symbol">✧</div>
+      <div><p class="eyebrow"><span></span> О ПРОЕКТЕ</p><h2>Не просто читать.<br><em>Чувствовать истории.</em></h2></div>
+      <p>«Не та реальность» — онлайн-библиотека авторской манги и комиксов. Это пространство для самостоятельных историй, необычных миров и персонажей, которых хочется помнить.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">✦</span><span>НЕ ТА <b>РЕАЛЬНОСТЬ</b></span></a><span>© 2026 · АВТОРСКИЙ ПРОЕКТ</span><a href="#home">НАВЕРХ ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
