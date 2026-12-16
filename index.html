@@ -305,6 +305,69 @@ auth-overlay[hidden] {
   window.SUPABASE_URL,
   window.SUPABASE_ANON_KEY
 );
+// Открытие и закрытие окна авторизации
+const authModal = document.getElementById("authModal");
+const authOpen = document.getElementById("authOpen");
+const authClose = document.getElementById("authClose");
+const authForm = document.getElementById("authForm");
+const authEmail = document.getElementById("authEmail");
+const authPassword = document.getElementById("authPassword");
+const authMessage = document.getElementById("authMessage");
+const registerButton = document.getElementById("registerButton");
+
+authOpen.addEventListener("click", () => {
+  authModal.hidden = false;
+});
+
+authClose.addEventListener("click", () => {
+  authModal.hidden = true;
+});
+
+authModal.addEventListener("click", (event) => {
+  if (event.target === authModal) {
+    authModal.hidden = true;
+  }
+});
+
+// Вход в аккаунт
+authForm.addEventListener("submit", async (event) => {
+  event.preventDefault();
+
+  authMessage.textContent = "Проверяем данные...";
+
+  const { data, error } = await supabaseClient.auth.signInWithPassword({
+    email: authEmail.value.trim(),
+    password: authPassword.value
+  });
+
+  if (error) {
+    authMessage.textContent = "Ошибка входа: " + error.message;
+    return;
+  }
+
+  authMessage.textContent = "Вы успешно вошли!";
+  authModal.hidden = true;
+  authOpen.textContent = "Мой аккаунт";
+});
+
+// Регистрация
+registerButton.addEventListener("click", async () => {
+  authMessage.textContent = "Создаём аккаунт...";
+
+  const { data, error } = await supabaseClient.auth.signUp({
+    email: authEmail.value.trim(),
+    password: authPassword.value
+  });
+
+  if (error) {
+    authMessage.textContent = "Ошибка регистрации: " + error.message;
+    return;
+  }
+
+  authMessage.textContent =
+    "Регистрация почти завершена. Проверьте почту для подтверждения аккаунта.";
+});
+
 const searchInput = document.getElementById("search");
 const cards = [...document.querySelectorAll(".story-card")];
 const empty = document.getElementById("empty");
