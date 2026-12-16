@@ -63,7 +63,79 @@
   object-fit:cover;
   display:block;
 }
-</style>
+auth-overlay[hidden] {
+  display: none !important;
+}
+
+.auth-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(10, 6, 20, 0.88);
+}
+
+.auth-box {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  padding: 32px;
+  background: #191229;
+  border: 1px solid #594675;
+  border-radius: 16px;
+  color: #fff;
+}
+
+.auth-box h2 {
+  margin-bottom: 12px;
+}
+
+.auth-box p {
+  color: #c4b8d5;
+  margin-bottom: 20px;
+}
+
+.auth-box label {
+  display: block;
+  margin: 14px 0 7px;
+}
+
+.auth-box input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  color: #fff;
+  background: #100b1d;
+  border: 1px solid #594675;
+  border-radius: 7px;
+}
+
+.auth-box button {
+  padding: 11px 16px;
+  margin-top: 16px;
+  border: 0;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+#loginButton,
+#registerButton {
+  width: 100%;
+  background: #a98be8;
+  color: #100b1d;
+}
+
+#authClose {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  background: transparent;
+  color: white;
+  font-size: 20px;
+}</style>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="config.js"></script>
 </head>
