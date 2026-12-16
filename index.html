@@ -199,7 +199,28 @@
   <a href="#home">НАВЕРХ ↑</a>
 </footer>
 
-<div class="reader-overlay" id="reader">
+<div class="auth-overlay" id="authModal" hidden>
+  <div class="auth-box">
+    <button type="button" id="authClose">✕</button>
+    <h2>Добро пожаловать</h2>
+    <p>Войди или создай аккаунт, чтобы пользоваться библиотекой.</p>
+
+    <form id="authForm">
+      <label for="authEmail">Электронная почта</label>
+      <input id="authEmail" type="email" placeholder="Твоя почта" required>
+
+      <label for="authPassword">Пароль</label>
+      <input id="authPassword" type="password" placeholder="Не менее 6 символов" minlength="6" required>
+
+      <button type="submit" id="loginButton">Войти</button>
+      <button type="button" id="registerButton">Создать аккаунт</button>
+    </form>
+
+    <p id="authMessage"></p>
+  </div>
+</div>
+
+  <div class="reader-overlay" id="reader">
   <div class="reader-header">
     <strong>ПОКА НЕ ПОГАС СВЕТ</strong>
     <button id="closeManga">Закрыть ✕</button>
