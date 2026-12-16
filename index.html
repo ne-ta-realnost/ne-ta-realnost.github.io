@@ -315,8 +315,15 @@ const authPassword = document.getElementById("authPassword");
 const authMessage = document.getElementById("authMessage");
 const registerButton = document.getElementById("registerButton");
 
-authOpen.addEventListener("click", () => {
-  authModal.hidden = false;
+authOpen.addEventListener("click", async () => {
+  const { data: { session } } = await supabaseClient.auth.getSession();
+
+  if (session) {
+    authMessage.textContent = "Вы уже вошли в аккаунт!";
+    authModal.hidden = false;
+  } else {
+    authModal.hidden = false;
+  }
 });
 
 authClose.addEventListener("click", () => {
